@@ -8,23 +8,15 @@
 }
 
 
-#portada{
-    margin: 0 auto;
-    margin-left: 435px;
-    padding: 0;
-    
-    
-    
-    
-  
+#portada {
+    width: 100%;
 }
 
-#portada header img{
+#portada header img {
+    display: block;
+    margin: 0 auto;
     width: 70%;
     min-width: 400px;
-   
-    
-   
 }
 
 footer{
@@ -37,7 +29,7 @@ footer{
 }
 
 .cubo{
-    border: 5px;
+    border: 5px solid;
     background-color: coral;
     border-radius: 5%;
     width: 250px;
