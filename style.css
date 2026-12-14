@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+    
+}
+
+.general{
+    background-color: palevioletred;
+}
+
+
+#portada{
+    margin: 0 auto;
+    margin-left: 435px;
+    padding: 0;
+    
+    
+    
+    
+  
+}
+
+#portada header img{
+    width: 70%;
+    min-width: 400px;
+   
+    
+   
+}
+
+footer{
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    
+    margin-top: 0px;
+}
+
+.cubo{
+    border: 5px;
+    background-color: coral;
+    border-radius: 5%;
+    width: 250px;
+    height: 250px;
+    margin: 15px;
+    padding: 10px;
+    list-style-type: none;
+}
+
+nav{
+    height: 100%;
+    width: 22%;
+}
+
+.navportada{
+    
+    border: orangered;
+    display: flex;
+
+}
+
+
+
