@@ -30,7 +30,8 @@ footer{
 }
 
 .cubo{
-    border: 5px solid;
+    color: white;
+    border: 5px solid #FF6EC7;
     background-color: #323236;
     border-radius: 5%;
     width: 250px;
