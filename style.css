@@ -4,7 +4,7 @@
 }
 
 .general{
-    background-color: palevioletred;
+    background-color: #12151c;
 }
 
 
@@ -17,6 +17,7 @@
     margin: 0 auto;
     width: 70%;
     min-width: 400px;
+    border: 2px solid #FF6EC7;
 }
 
 footer{
@@ -24,20 +25,20 @@ footer{
     justify-content: center;
     flex-wrap: nowrap;
     flex-direction: row;
-    background-color: coral;
+    background-color: #12151c;
     margin-top: 0px;
 }
 
 .cubo{
     border: 5px solid;
-    background-color: coral;
+    background-color: #323236;
     border-radius: 5%;
     width: 250px;
     height: 250px;
     margin: 15px;
     padding: 10px;
     list-style-type: none;
-    background-color: chocolate;
+    background-color: #323236;
 }
 
 nav{
