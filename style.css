@@ -1,18 +1,14 @@
 * {
     box-sizing: border-box;
-    
 }
 
-.general{
+.general {
     background-color: #12151c;
 }
-
 
 #portada {
     width: 100%;
 }
-
-
 
 #portada header img {
     display: block;
@@ -22,24 +18,62 @@
     border: 2px solid #FF6EC7;
 }
 
-header img{
+.bloqs-indice {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+    padding: 20px;
+    background-color: #12151c;
+}
+
+.bloq-izquierdo {
+    flex: 1;
+    background-color: #323236;
+    border: 3px solid #2CE6E6;
+    padding: 15px;
+    color: white;
+}
+
+.bloq-izquierdo img {
+    display: block;
+    width: 100%;
+    margin: 10px;
+}
+
+.bloq-central {
+    flex: 2;
+    background-color: #323236;
+    border: 3px solid #FF9E44;
+    padding: 20px;
+    color: white;
+}
+
+.bloq-derecho {
+    flex: 1;
+    background-color: #323236;
+    border: 3px solid #FF6EC7;
+    padding: 15px;
+    color: white;
+}
+
+.anuncio {
+    background-color: #12151c;
+    border: 1px solid #FF6EC7;
+    padding: 10px;
+    margin-top: 12px;
+}
+
+#indice img {
     width: 35%;
     display: block;
     margin: 0 auto;
     padding: 0;
-    min-width: none;
-    max-width: none;
     border: 10px solid #2CE6E6;
-    border-bottom:10px solid #FF6EC7;
+    border-bottom: 10px solid #FF6EC7;
 }
 
-#indice nav{
-    display: block;
-    border: 2px solid #FF9E44;
-    background-color: #12151c;
-}
-
-footer{
+footer {
     display: flex;
     justify-content: center;
     flex-wrap: nowrap;
@@ -48,7 +82,7 @@ footer{
     margin-top: 0px;
 }
 
-.cubo{
+.cubo {
     color: white;
     border: 5px solid #FF6EC7;
     background-color: #323236;
@@ -58,20 +92,13 @@ footer{
     margin: 15px;
     padding: 10px;
     list-style-type: none;
-    background-color: #323236;
 }
 
-nav{
-    height: 100%;
-    width: 22%;
-}
-
-.navportada{
-    
+.navportada {
     border: orangered;
     display: flex;
-
 }
+
 
 
 
