@@ -75,6 +75,31 @@
     border-bottom: 10px solid #FF6EC7;
 }
 
+#galeriacabecera img{
+    width: 50%;
+    display: block;
+    margin: 0 auto;
+    padding: 0;
+    border: 10px solid #2CE6E6;
+    border-bottom: 10px solid #FF6EC7;
+}
+
+#galeriaimg1 img{
+    width: 25%;
+    display: block;
+    margin: 0 auto;
+    padding: 0;
+    border: 5px solid #2CE6E6;
+    border-bottom: 5px solid #FF6EC7;
+
+}
+
+#galeriah2 h2{
+    text-align: center;
+    border: #2CE6E6 solid 2px;
+    border-bottom: #FF9E44 solid 2px;
+}
+
 footer {
     display: flex;
     justify-content: center;
