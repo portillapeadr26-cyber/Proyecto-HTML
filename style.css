@@ -213,3 +213,16 @@ footer {
     font-size: 30px
 }
 
+.contenido{
+    color: white;
+    font-size: 20px;
+    text-align: center;
+}
+
+.fondos-multiples{
+    background-color: #12151c;
+    background-image: url(recursos/fondocarru2.jpg),url(recursos/fondocarru.jpg);
+    background-repeat: no-repeat,no-repeat;
+     background-position: right center;
+     background-size: 100% 100%, cover;
+}
