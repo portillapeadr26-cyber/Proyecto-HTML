@@ -84,22 +84,31 @@
     border-bottom: 10px solid #FF6EC7;
 }
 
-.galeriaimg img{
-    width: 25%;
-    display: block;
-    margin: 0 auto;
-    margin-bottom: 20px;
-    padding: 0;
-    border: 5px solid #2CE6E6;
-    border-bottom: 5px solid #FF6EC7;
-
-}
-
-#galeriah2 h2{
+.galeriaimg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
-    border: #2CE6E6 solid 2px;
-    border-bottom: #FF9E44 solid 2px;
+    background-color: #12151c;
+    border: 2px solid #2CE6E6;
+    border-bottom: 4px solid #FF6EC7;
+    padding: 20px;
+    margin: 20px;
+    max-width: 850px;
+    border-radius: 10px;
 }
+
+.galeriaimg img {
+    display: block;
+    max-width: 100%;
+    border-radius: 6px;
+}
+
+#galeriah2 {
+    color: white;
+}
+
+
 
 footer {
     display: flex;
