@@ -67,12 +67,22 @@
 }
 
 #indice img {
-    width: 70%;
+    width: 50%;
     display: block;
     margin: 0 auto;
     padding: 0;
     border: 10px solid #2CE6E6;
     border-bottom: 10px solid #FF6EC7;
+}
+
+#portcarrusel img{
+    width: 50%;
+    display: block;
+    margin: 0 auto;
+    padding: 0;
+    border: 10px solid #2CE6E6;
+    border-bottom: 10px solid #FF6EC7;
+    background-color: #12151c;
 }
 
 #galeriacabecera img{
@@ -136,6 +146,41 @@ footer {
     display: flex;
 }
 
+.menuhorizontal{
+    background-color: #12151c;
+    border-top: 2px solid #2CE6E6;
+    border-bottom: 2px solid #FF6EC7;
+    display: flex;
+    height: 150px;
+    color: white;
+    margin: 15px;
+    width: 99%;
+}
 
+.menuhorizontal a{
+    color: #2CE6E6;
+}
 
+.carrusel{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
+.carrusel img {
+    
+    border: 2px solid #2CE6E6;
+    border-bottom: 4px solid #FF6EC7;
+    border-radius: 10px;
+}
+.flecha-izquierda{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.flecha-derecha{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
