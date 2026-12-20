@@ -75,6 +75,11 @@
     border-bottom: 10px solid #FF6EC7;
 }
 
+.mainindice{
+    font-size: 40px;
+    color: #2CE6E6;
+}
+
 #portcarrusel img{
     width: 50%;
     display: block;
@@ -161,6 +166,13 @@ footer {
     color: #2CE6E6;
 }
 
+.colorenlaces ol{
+    color: #2CE6E6;
+}
+.colorenlaces ul{
+    color: #2CE6E6;
+}
+
 .carrusel{
     flex: 1;
     display: flex;
@@ -169,18 +181,35 @@ footer {
 }
 
 .carrusel img {
-    
+    width: 350px;
     border: 2px solid #2CE6E6;
     border-bottom: 4px solid #FF6EC7;
     border-radius: 10px;
 }
 .flecha-izquierda{
+    width: 70px;
+    height: 350px;
     display: flex;
     justify-content: center;
     align-items: center;
 }
 .flecha-derecha{
+    width: 70px;
+    height: 350px;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
+.texto-centro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.texto-centro p {
+    color: #ffffff;
+    text-align: center;
+    font-size: 30px
+}
+
